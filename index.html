@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mark Ian Ballesca — Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Floating Theme Toggle -->
+  <button id="themeToggle" class="floating-theme-toggle" aria-label="Toggle theme">🌙</button>
+
+
+
+  <!-- Professional Profile -->
+  <section id="profile" class="profile-section">
+    <div class="profile-container">
+      <div class="profile-header">
+        <div class="profile-image-wrap reveal">
+          <div class="profile-image-box">
+            <img src="dell.png" alt="Mark Ian Ballesca" class="profile-image">
+          </div>
+        </div>
+        <div class="profile-info reveal">
+          <div class="profile-badge">🏆 Available for opportunities</div>
+          <h1 class="profile-name">Mark Ian Ballesca</h1>
+          <p class="profile-title">Full-Stack Developer · IT Student · Web Enthusiast</p>
+          <p class="profile-location">📍 Pangasinan, Philippines</p>
+          <div class="profile-links">
+            <button id="contactMeBtn" class="profile-link-btn contact-me-btn">Contact Me</button>
+          </div>
+        </div>
+      </div>
+      <div class="profile-description reveal">
+        <p>Hey, I'm Mark Ian Ballesca — a 4th-year IT student from the Philippines, deeply passionate about building things for the web. I believe that great design and clean code aren't opposites — they're partners.</p>
+        <p style="margin-top: 1rem;">I spend my days (and honestly, most of my nights) learning everything I can about modern web development: from crafting accessible, performant UIs to understanding how systems talk to each other through APIs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <div class="marquee-section">
+    <div class="marquee-track" id="marquee">
+      <span class="marquee-item"><span class="marquee-dot"></span> HTML &amp; CSS</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> JavaScript</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> React</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Node.js</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> UI Design</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Figma</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Git &amp; GitHub</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> REST APIs</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Responsive Design</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Tailwind CSS</span>
+      <!-- duplicate for infinite loop -->
+      <span class="marquee-item"><span class="marquee-dot"></span> HTML &amp; CSS</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> JavaScript</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> React</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Node.js</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> UI Design</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Figma</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Git &amp; GitHub</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> REST APIs</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Responsive Design</span>
+      <span class="marquee-item"><span class="marquee-dot"></span> Tailwind CSS</span>
+    </div>
+  </div>
+
+  <!-- Experience -->
+  <section id="experience">
+    <div class="section-label">My Journey</div>
+    <h2 class="section-title reveal">Experience &amp; <em>Achievements</em></h2>
+    <div class="experience-grid reveal">
+      <div class="experience-card">
+        <div class="exp-year">2024 - Present</div>
+        <h3 class="exp-title">Web Development Student</h3>
+        <p class="exp-company">Pangasinan State University</p>
+        <p class="exp-desc">4th year IT student specializing in web development, focusing on frontend and full-stack technologies.</p>
+      </div>
+      <div class="experience-card">
+        <div class="exp-year">2023 - 2024</div>
+        <h3 class="exp-title">Self-Taught Developer</h3>
+        <p class="exp-company">Freelance Projects</p>
+        <p class="exp-desc">Built multiple projects including MarineRec, BudgetBuddy, and various UI components while contributing to open-source.</p>
+      </div>
+      <div class="experience-card">
+        <div class="exp-year">2022 - Present</div>
+        <h3 class="exp-title">Design & Development</h3>
+        <p class="exp-company">Personal Portfolio</p>
+        <p class="exp-desc">Continuously learning and experimenting with modern web technologies, design patterns, and best practices.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="tech-stack">
+    <div class="section-label">My Expertise</div>
+    <h2 class="section-title reveal">Tech Stack</h2>
+    
+    <div class="tech-stack-grid reveal">
+      <!-- Frontend -->
+      <div class="tech-category">
+        <h3 class="tech-category-title">Frontend</h3>
+        <div class="tech-tags">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Tailwind CSS</span>
+          <span class="tech-tag">UI Design</span>
+          <span class="tech-tag">Figma</span>
+          <span class="tech-tag">Responsive Design</span>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="tech-category">
+        <h3 class="tech-category-title">Backend</h3>
+        <div class="tech-tags">
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">PHP</span>
+          <span class="tech-tag">MySQL</span>
+          <span class="tech-tag">REST APIs</span>
+          <span class="tech-tag">Database Design</span>
+        </div>
+      </div>
+
+      <!-- DevOps & Tools -->
+      <div class="tech-category">
+        <h3 class="tech-category-title">DevOps & Cloud</h3>
+        <div class="tech-tags">
+          <span class="tech-tag">Git</span>
+          <span class="tech-tag">GitHub</span>
+          <span class="tech-tag">Vercel</span>
+          <span class="tech-tag">Vite</span>
+          <span class="tech-tag">npm</span>
+          <span class="tech-tag">Version Control</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="section-label">Selected work</div>
+    <h2 class="section-title reveal">Projects I've <em>Built.</em></h2>
+    <div class="projects-grid reveal">
+
+      <!-- Each card has data-project attribute linking to project data in script.js -->
+      <div class="project-card" data-project="marinerec">
+        <div class="project-num">01 — Featured</div>
+        <div class="project-title">MarineRec</div>
+        <div class="project-desc">A real-time web system for maritime students to securely store, organize, and access their medical records in one place. Built with modern web technologies, it features cloud storage, quick retrieval, and a clean, user-friendly dashboard for efficient health record management.</div>
+        <div class="project-footer">
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JAVASCRIPT</span>
+            <span class="stack-tag">XAMPP</span>
+            <span class="stack-tag">PHP</span>
+          </div>
+          <button class="project-link project-showcase-btn">View showcase <span class="project-arrow">→</span></button>
+        </div>
+        <div class="project-bg-num">01</div>
+
+      </div>
+      
+      <div class="project-card" data-project="portfolio">
+        <div class="project-num">02</div>
+        <div class="project-title">Personal Portfolio Website</div>
+        <div class="project-desc">Modern, responsive portfolio showcasing projects, skills, and experience with dark/light mode support and smooth animations.</div>
+        <div class="project-footer">
+          <div class="project-stack">
+            <span class="stack-tag">HTML5</span>
+            <span class="stack-tag">CSS3</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <button class="project-link project-showcase-btn">View showcase <span class="project-arrow">→</span></button>
+        </div>
+        <div class="project-bg-num">04</div>
+      </div>
+
+      <div class="project-card" data-project="weather">
+        <div class="project-num">03</div>
+        <div class="project-title">Weather App</div>
+        <div class="project-desc">Real-time weather application with geolocation, detailed forecasts, and beautiful UI with animated weather icons.</div>
+        <div class="project-footer">
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JAVASCRIPT</span>
+            <span class="stack-tag">XAMPP</span>
+            <span class="stack-tag">PHP</span>
+            <span class="stack-tag">OpenWeather API</span>
+          </div>
+          <button class="project-link project-showcase-btn">View showcase <span class="project-arrow">→</span></button>
+        </div>
+        <div class="project-bg-num">05</div>
+      </div>
+
+      <div class="project-card" data-project="notes">
+        <div class="project-num">04</div>
+        <div class="project-title">Exam System</div>
+        <div class="project-desc">A web-based examination system with real-time monitoring, enabling students to take exams online while automatically detecting and recording any tab-switching activity to ensure exam integrity.</div>
+        <div class="project-footer">
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JAVASCRIPT</span>
+            <span class="stack-tag">XAMPP</span>
+            <span class="stack-tag">PHP</span>
+          </div>
+          <button class="project-link project-showcase-btn">View showcase <span class="project-arrow">→</span></button>
+        </div>
+        <div class="project-bg-num">06</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Connect Section -->
+  <section id="connect">
+    <div class="section-label">Let's Connect</div>
+    <h2 class="section-title reveal">Let's build <em>something great.</em></h2>
+    <div class="connect-description reveal">
+      <p>I'm currently open to internship opportunities, freelance projects, and collaborations. Don't be shy — drop me a line.</p>
+    </div>
+    <div class="connect-buttons reveal">
+      <button id="contactEmailBtnBottom" class="connect-btn connect-btn-primary">Send email</button>
+      <a href="https://github.com/mrky214" target="_blank" rel="noopener" class="connect-btn connect-btn-secondary">GitHub</a>
+      <a href="https://www.linkedin.com/in/mark-ian-ballesca-aa070b401/" target="_blank" rel="noopener" class="connect-btn connect-btn-secondary">LinkedIn</a>
+      <a href="https://www.facebook.com/Marky.Yanny04" target="_blank" rel="noopener" class="connect-btn connect-btn-secondary">Facebook</a>
+      <button id="resumeBtnBottom" class="connect-btn connect-btn-secondary">Resume</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-copy">© 2026 Ballesca — All Rights Reserved <span>♥</span></div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════
+       RESUME MODAL — slides up from bottom
+  ════════════════════════════════════════════════════ -->
+  <div id="resumeModal" class="resume-modal-overlay" role="dialog" aria-modal="true" aria-label="Resume">
+    <div class="resume-modal-sheet">
+
+      <!-- drag handle -->
+      <div class="resume-sheet-handle"></div>
+
+      <div class="resume-modal-header">
+        <div class="resume-tabs">
+          <button class="resume-tab active" data-tab="digital">Digital</button>
+          <button class="resume-tab" data-tab="pdf">PDF</button>
+        </div>
+        <div class="resume-modal-actions">
+          <a href="resume.pdf" class="resume-download-btn" download>Download PDF</a>
+          <button class="resume-close" id="resumeClose" aria-label="Close resume">✕</button>
+        </div>
+      </div>
+
+      <div id="tab-digital" class="resume-pane active">
+        <div class="digital-resume">
+          <div class="dr-header">
+            <div class="dr-name">Mark Ian Ballesca</div>
+            <div class="dr-role">Aspiring Web Developer · IT Student</div>
+            <div class="dr-contact-row">
+              <span>Pangasinan, Philippines</span>
+              <a href="https://github.com/mrky214">github.com/mrky214</a>
+              <a href="https://www.linkedin.com/in/mark-ian-ballesca-aa070b401/">LinkedIn</a>
+            </div>
+          </div>
+          <div class="dr-body">
+            <div class="dr-section">
+              <div class="dr-section-title">Summary</div>
+              <p>4th-year Information Technology student passionate about building modern, accessible, and performant web experiences. Focused on frontend development with growing full-stack skills.</p>
+            </div>
+            <div class="dr-section">
+              <div class="dr-section-title">Skills</div>
+              <div class="dr-skills-grid">
+                <div>
+                  <div class="dr-skill-label">Frontend</div>
+                  <div class="dr-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Tailwind</span></div>
+                </div>
+                <div>
+                  <div class="dr-skill-label">Backend</div>
+                  <div class="dr-tags"><span>Node.js</span><span>Express</span><span>PHP</span><span>MySQL</span></div>
+                </div>
+                <div>
+                  <div class="dr-skill-label">Tools</div>
+                  <div class="dr-tags"><span>Git</span><span>GitHub</span><span>Figma</span><span>Vite</span><span>Vercel</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="dr-section">
+              <div class="dr-section-title">Projects</div>
+              <div class="dr-project">
+                <div class="dr-project-title">MarineRec</div>
+                <div class="dr-project-stack">HTML · CSS · JavaScript · PHP · XAMPP</div>
+                <p>Real-time web system for maritime students to securely manage medical records with cloud storage and a user-friendly dashboard.</p>
+              </div>
+              <div class="dr-project">
+                <div class="dr-project-title">Weatherwise</div>
+                <div class="dr-project-stack">HTML · CSS · JavaScript · PHP · OPENWEATHER API</div>
+                <p>Real-time weather application with geolocation, detailed forecasts, and beautiful UI with animated weather icons.</p>
+              </div>
+              <div class="dr-project">
+                <div class="dr-project-title">EXAM SYSTEM</div>
+                <div class="dr-project-stack">HTML · CSS · JavaScript · PHP · MySQL</div>
+                <p>A web-based examination system with real-time monitoring, enabling students to take exams online while automatically detecting and recording any tab-switching activity to ensure exam integrity.</p>
+              </div>
+            </div>
+            <div class="dr-section">
+              <div class="dr-section-title">Education</div>
+              <div class="dr-edu-degree">Bachelor of Science in Information Technology</div>
+              <div class="dr-edu-school">Philippine College of Science and Technology · 2022 – Present · 4th Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-pdf" class="resume-pane">
+        <iframe class="resume-iframe" src="resume.pdf"></iframe>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       PROJECT SHOWCASE MODAL
+  ════════════════════════════════════════════════════ -->
+  <div id="projectModal" class="project-modal-overlay" role="dialog" aria-modal="true" aria-label="Project showcase">
+    <div class="project-modal-box">
+      <button class="project-modal-close" id="projectModalClose" aria-label="Close">✕</button>
+
+      <!-- Header -->
+      <div class="pm-header">
+        <div class="pm-num" id="pmNum"></div>
+        <h2 class="pm-title" id="pmTitle"></h2>
+        <p class="pm-short" id="pmShort"></p>
+        <div class="pm-stack" id="pmStack"></div>
+      </div>
+
+      <!-- Screenshots carousel -->
+      <div class="pm-screenshots-section">
+        <div class="pm-section-label">Screenshots</div>
+        <div class="pm-screenshots-container">
+          <button class="pm-arrow pm-arrow-prev" id="pmPrevBtn" aria-label="Previous screenshot">‹</button>
+          <div class="pm-screenshots" id="pmScreenshots">
+            <!-- injected by JS -->
+          </div>
+          <button class="pm-arrow pm-arrow-next" id="pmNextBtn" aria-label="Next screenshot">›</button>
+        </div>
+        <div class="pm-carousel-dots" id="pmDots"></div>
+      </div>
+
+      <!-- Two-col info -->
+      <div class="pm-info-grid">
+        <div class="pm-info-col">
+          <div class="pm-section-label">Overview</div>
+          <p class="pm-overview" id="pmOverview"></p>
+        </div>
+        <div class="pm-info-col">
+          <div class="pm-section-label">Key Features</div>
+          <ul class="pm-features" id="pmFeatures"></ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════
+       CONTACT MESSAGE MODAL
+  ════════════════════════════════════════════════════ -->
+  <div id="contactModal" class="contact-modal-overlay" role="dialog" aria-modal="true" aria-label="Send a message">
+    <div class="contact-modal-box">
+      <button class="contact-modal-close" id="contactModalClose" aria-label="Close">✕</button>
+      <div class="cm-header">
+        <div class="cm-label">Get in touch</div>
+        <h2 class="cm-title">Send me a <em>message.</em></h2>
+        <p class="cm-sub">I'll get back to you as soon as possible.</p>
+      </div>
+      <form class="cm-form" id="contactForm" novalidate>
+        <div class="cm-field">
+          <label class="cm-field-label" for="cmName">Name</label>
+          <input class="cm-input" id="cmName" type="text" placeholder="Your full name" autocomplete="name" required />
+        </div>
+        <div class="cm-field">
+          <label class="cm-field-label" for="cmEmailUser">Email</label>
+          <div class="cm-email-row">
+            <input class="cm-input cm-email-user" id="cmEmailUser" type="text" placeholder="yourname" autocomplete="off" required />
+            <span class="cm-email-at">@</span>
+            <select class="cm-input cm-email-domain" id="cmEmailDomain">
+              <option value="gmail.com">gmail.com</option>
+              <option value="yahoo.com">yahoo.com</option>
+              <option value="outlook.com">outlook.com</option>
+              <option value="hotmail.com">hotmail.com</option>
+              <option value="icloud.com">icloud.com</option>
+              <option value="protonmail.com">protonmail.com</option>
+            </select>
+          </div>
+        </div>
+        <div class="cm-field">
+          <label class="cm-field-label" for="cmMessage">Message</label>
+          <textarea class="cm-input cm-textarea" id="cmMessage" placeholder="Tell me about your project or just say hi..." rows="5" required></textarea>
+        </div>
+        <div class="cm-status" id="cmStatus"></div>
+        <button class="cm-submit" id="cmSubmit" type="submit">
+          <span class="cm-submit-text">Send Message ✉</span>
+          <span class="cm-submit-loading" hidden>Sending…</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
